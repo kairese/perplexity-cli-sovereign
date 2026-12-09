@@ -65,7 +65,7 @@
     "tiktoken": "^1.0.22",
     "undici": "^7.16.0",
     "uuid": "^9.0.1",
-    "ws": "^8.18.3"
+    "ws": "^8.23.1"
   },
   "optionalDependencies": {
     "@lydell/node-pty": "1.1.0",
