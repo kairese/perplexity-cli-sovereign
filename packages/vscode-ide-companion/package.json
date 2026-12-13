@@ -130,7 +130,7 @@
     "@types/vscode": "^1.107.0",
     "@typescript-eslint/eslint-plugin": "^8.31.1",
     "@typescript-eslint/parser": "^8.31.1",
-    "@vscode/vsce": "^3.7.1",
+    "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.25.12",
     "eslint": "^9.39.2",
     "npm-run-all2": "^8.0.4",
